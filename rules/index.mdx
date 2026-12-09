@@ -75,37 +75,678 @@ icon: Scale
 
 ## 2. Правила общения [#rules-chat]
 
-<RuleCards section={2} />
+<div className="rule-list">
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">2.1</span>
+        <span>Токсичное поведение</span>
+      </h3>
+      <p className="rule-card__description">Запрещены оскорбления, угрозы, травля, провокации, акцентирование на национальности, расе, религии, половой принадлежности или иных личных характеристиках участников.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>мут до 1 часа</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>мут до 1 дня</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">3</span>
+          <span>мут до 7 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">4</span>
+          <span>блокировка до 7 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">2.2</span>
+        <span>Спам, флуд и капс</span>
+      </h3>
+      <p className="rule-card__description">Запрещено засорение чата повторяющимися сообщениями, бессмысленным текстом, чрезмерным использованием ЗАГЛАВНЫХ БУКВ.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>мут до 30 минут</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">3</span>
+          <span>мут до 3 часов</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">2.3</span>
+        <span>Запрещённые темы</span>
+      </h3>
+      <p className="rule-card__description">Запрещено обсуждение политики, религии, экстремизма, пропаганда насилия, наркотических средств, суицида, а также любой контент, способный нанести ущерб репутации проекта.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>мут до 3 часов</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>мут до 1 дня</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">3</span>
+          <span>блокировка до 3 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">2.4</span>
+        <span>Реклама</span>
+      </h3>
+      <p className="rule-card__description">Запрещено размещение рекламы или упоминание сторонних игровых серверов, Discord-серверов, каналов, сайтов без согласования с администрацией.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка навсегда</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">2.5</span>
+        <span>Нецензурная брань</span>
+      </h3>
+      <p className="rule-card__description">Злоупотребление нецензурной бранью запрещено. Умеренное использование допускается при отсутствии жалоб от других участников.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>мут до 1 часа</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">3</span>
+          <span>мут до 6 часов</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">2.6</span>
+        <span>Доксинг</span>
+      </h3>
+      <p className="rule-card__description">Запрещено распространение личной или конфиденциальной информации других участников без их явного согласия.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка до 30 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка навсегда</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">2.7</span>
+        <span>Дезинформация и клевета</span>
+      </h3>
+      <p className="rule-card__description">Запрещено распространение заведомо ложной информации об администрации, проекте или других участниках.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>мут до 7 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка до 14 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+</div>
 
 ---
 
 ## 3. Игровые правила [#rules-gameplay]
 
-<RuleCards section={3} />
+<div className="rule-list">
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.1</span>
+        <span>Гриферство</span>
+      </h3>
+      <p className="rule-card__description">Запрещены любые формы гриферства: разрушение чужих построек, воровство, порча территории.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка до 7 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>до 30 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">3</span>
+          <span>навсегда</span>
+        </li>
+      </ol>
+    </section>
+    <section className="rule-card__detail rule-card__note" aria-label="Примечание">
+      <h4>Примечание</h4>
+      <p>Возврат украденного имущества обязателен.</p>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.2</span>
+        <span>Читы и запрещённые моды</span>
+      </h3>
+      <p className="rule-card__description">Запрещено использование читов, X-Ray, Fly, Killaura, Speed, NoClip и любых других модификаций, дающих игровое преимущество.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка до 14 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>навсегда</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.3</span>
+        <span>Дюпы, баги и эксплойты</span>
+      </h3>
+      <p className="rule-card__description">Запрещено использование дюпов, багов, уязвимостей. Умалчивание об обнаруженных уязвимостях приравнивается к их использованию.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка до 30 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>навсегда</span>
+        </li>
+      </ol>
+    </section>
+    <section className="rule-card__detail rule-card__note" aria-label="Примечание">
+      <h4>Примечание</h4>
+      <p>Сообщение об уязвимости администрации поощряется.</p>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.4</span>
+        <span>Лаг-машины</span>
+      </h3>
+      <p className="rule-card__description">Запрещено создание построек, механизмов или ферм, создающих чрезмерную нагрузку на сервер.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>удаление постройки + предупреждение</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка до 3 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.5</span>
+        <span>ДМ (Deathmatch)</span>
+      </h3>
+      <p className="rule-card__description">Запрещены убийства других игроков без причины или без согласия обеих сторон.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение + возврат</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка до 7 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.6</span>
+        <span>Мультиаккаунты</span>
+      </h3>
+      <p className="rule-card__description">Запрещено использование мультиаккаунта для обхода ограничений или получения преимуществ.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка всех аккаунтов до 14 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>навсегда</span>
+        </li>
+      </ol>
+    </section>
+    <section className="rule-card__detail rule-card__exception" aria-label="Исключение">
+      <h4>Исключение</h4>
+      <p>Допускается один дополнительный аккаунт для прогрузки ферм при уведомлении администрации.</p>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.7</span>
+        <span>Никнеймы и скины</span>
+      </h3>
+      <p className="rule-card__description">Запрещено использование никнеймов и скинов, содержащих оскорбления, нацистскую символику, политический контент, непристойности.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>кик с требованием смены</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка до 1 дня</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">3</span>
+          <span>до 7 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.8</span>
+        <span>Передача аккаунта</span>
+      </h3>
+      <p className="rule-card__description">Запрещена передача, продажа или дарение аккаунта третьим лицам без согласования с администрацией.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка до 14 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>навсегда</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.9</span>
+        <span>Сделки за реальные деньги</span>
+      </h3>
+      <p className="rule-card__description">Запрещена продажа или покупка внутриигровых ресурсов, предметов, услуг, аккаунтов за реальные деньги или криптовалюту.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка навсегда</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">3.10</span>
+        <span>Помеха игровому процессу</span>
+      </h3>
+      <p className="rule-card__description">Запрещено создавать помехи игровому процессу.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>кик</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка до 1 дня</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">3</span>
+          <span>до 7 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+</div>
 
 ---
 
 ## 4. Территории и приваты [#rules-territories]
 
-<RuleCards section={4} />
+<div className="rule-list">
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">4.1</span>
+      </h3>
+      <p className="rule-card__description">Занятая территория должна быть чётко обозначена табличками, баннерами, забором или иным видимым способом. Необозначенная территория считается свободной.</p>
+    </div>
+    <section className="rule-card__detail rule-card__exception" aria-label="Исключение">
+      <h4>Исключение</h4>
+      <p>Правило не распространяется на спавны во всех мирах.</p>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">4.2</span>
+      </h3>
+      <p className="rule-card__description">Запрещено строительство в радиусе 100 блоков от чужой занятой территории без письменного согласия её владельца.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение + 7 дней на перенос</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>принудительное удаление</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">4.3</span>
+      </h3>
+      <p className="rule-card__description">В радиусе 500 блоков от спавна строительство возможно только с разрешения администрации.</p>
+    </div>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">4.4</span>
+      </h3>
+      <p className="rule-card__description">Запрещено намеренное уродование ландшафта: бессмысленные столбы, лавакасты, огромные дыры.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение + 3 дня на исправление</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>удаление + блокировка до 1 дня</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">4.5</span>
+      </h3>
+      <p className="rule-card__description">Владелец территории вправе запретить вход на свою территорию. Запрет должен быть указан на табличке у входа. Игрок, не покинувший территорию в течение 2 минут после уведомления, может быть убит владельцем без последствий.</p>
+    </div>
+  </article>
+</div>
 
 ---
 
 ## 5. Фермы и постройки [#rules-farms]
 
-<RuleCards section={5} />
+<div className="rule-list">
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">5.1</span>
+      </h3>
+      <p className="rule-card__description">Фермы мобов разрешены при условии, что они не создают чрезмерную нагрузку на сервер.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>удаление фермы</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">5.2</span>
+      </h3>
+      <p className="rule-card__description">Разрешены стандартные ванильные автоматические фермы (пшеница, тростник, железо, золото, камень и т.д.).</p>
+    </div>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">5.3</span>
+      </h3>
+      <p className="rule-card__description">AFK-фермы разрешены при условии отсутствия макросов, ботов или иного стороннего ПО.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>блокировка до 7 дней</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>до 30 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+</div>
 
 ---
 
 ## 6. Торговля и экономика [#rules-economy]
 
-<RuleCards section={6} />
+<div className="rule-list">
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">6.1</span>
+      </h3>
+      <p className="rule-card__description">Все торговые сделки должны осуществляться честно. Обман, невыполнение договорённостей, манипуляции запрещены.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>возврат ресурсов + предупреждение</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка до 3 дней</span>
+        </li>
+      </ol>
+    </section>
+    <section className="rule-card__detail rule-card__note" aria-label="Примечание">
+      <h4>Примечание</h4>
+      <p>Возмещение ущерба возможно только при наличии доказательств сделки.</p>
+    </section>
+  </article>
+</div>
 
 ---
 
 ## 7. Модерация и жалобы [#rules-reports]
 
-<RuleCards section={7} />
+<div className="rule-list">
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">7.1</span>
+      </h3>
+      <p className="rule-card__description">Жалобы принимаются исключительно через систему тикетов в официальных социальных сетях проекта. Жалоба должна содержать доказательства нарушения (скриншоты, видеозаписи).</p>
+    </div>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">7.2</span>
+      </h3>
+      <p className="rule-card__description">подача заведомо ложных жалоб, фальсификация доказательств запрещены.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>блокировка до 7 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+  <article className="rule-card">
+    <div className="rule-card__main">
+      <h3 className="rule-card__heading">
+        <span className="rule-card__number">7.3</span>
+      </h3>
+      <p className="rule-card__description">Информация из тикетов является конфиденциальной. Разглашение содержания тикетов третьим лицам запрещено.</p>
+    </div>
+    <section className="rule-card__detail rule-card__punishment" aria-label="Наказание">
+      <h4>Наказание</h4>
+      <ol className="punishment-steps">
+        <li className="punishment-step">
+          <span className="punishment-step__number">1</span>
+          <span>предупреждение</span>
+        </li>
+        <li className="step-arrow" aria-hidden="true">→</li>
+        <li className="punishment-step">
+          <span className="punishment-step__number">2</span>
+          <span>мут до 3 дней</span>
+        </li>
+      </ol>
+    </section>
+  </article>
+</div>
 
 ---
 
