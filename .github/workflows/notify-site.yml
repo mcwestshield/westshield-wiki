@@ -1,0 +1,37 @@
+name: Rebuild site from wiki
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.mdx'
+      - '**.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notify-site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger site build
+        env:
+          SITE_DISPATCH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+          WIKI_SHA: ${{ github.sha }}
+        run: |
+          if [ -z "$SITE_DISPATCH_TOKEN" ]; then
+            echo "::error::Add the SITE_DISPATCH_TOKEN Actions secret to westshield-wiki."
+            exit 1
+          fi
+
+          payload=$(jq -n --arg sha "$WIKI_SHA" \
+            '{event_type: "wiki-updated", client_payload: {wiki_sha: $sha}}')
+
+          curl --fail-with-body --silent --show-error \
+            --request POST \
+            --url https://api.github.com/repos/mcwestshield/westshield-site/dispatches \
+            --header "Accept: application/vnd.github+json" \
+            --header "Authorization: Bearer $SITE_DISPATCH_TOKEN" \
+            --header "X-GitHub-Api-Version: 2022-11-28" \
+            --data "$payload"
