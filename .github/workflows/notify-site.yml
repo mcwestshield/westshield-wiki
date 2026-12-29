@@ -6,6 +6,7 @@ on:
     paths:
       - '**.mdx'
       - '**.json'
+      - 'assets/**'
   workflow_dispatch:
 
 permissions:
